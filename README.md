@@ -1,5 +1,6 @@
 # The World in One Picture — Friday 4 December 2026
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
 [![Rank](https://make.fun/badge/news-image-20261204/Mittominato/news-image-20261204-v2/rank.svg)](https://make.fun/c/news-image-20261204)
 [![Reward](https://make.fun/badge/news-image-20261204/Mittominato/news-image-20261204-v2/reward.svg)](https://make.fun/c/news-image-20261204)
 
